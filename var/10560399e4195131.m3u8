@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:6
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-MEDIA:LANGUAGE="ar",AUTOSELECT=YES,CHANNELS="2",TYPE=AUDIO,URI="https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index__6.m3u8",GROUP-ID="audio_0",DEFAULT=NO,NAME="ar"
+#EXT-X-STREAM-INF:CODECS="mp4a.40.2,avc1.640029",AVERAGE-BANDWIDTH=2961164,RESOLUTION=1080x1920,VIDEO-RANGE=SDR,FRAME-RATE=25.0,BANDWIDTH=4391171,AUDIO="audio_0"
+https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index__4.m3u8
