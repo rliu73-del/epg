@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:7
+## Packaged by 3Q (https://3q.video)
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_A1",NAME="audio_5",DEFAULT=YES,CHANNELS="2",URI="https://sdn-global-live-streaming-packager-cache.3qsdn.com/132661/2646afcdcd49e428_33658929_2611171101_media_5.m3u8"
+
+
+
+
+#EXT-X-STREAM-INF:BANDWIDTH=4632196,RESOLUTION=1920x1080,CODECS="avc1.4d4028,mp4a.40.2",AUDIO="group_A1"
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/132661/2646afcdcd49e428_33658929_2611171101_media_4.m3u8
