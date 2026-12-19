@@ -1,0 +1,9 @@
+#EXTM3U
+#EXT-X-VERSION:3
+## Created with Broadpeak BkS350 Origin Packager  (version=1.14.4-30793)
+
+# variants
+#EXT-X-STREAM-INF:BANDWIDTH=4204000,AVERAGE-BANDWIDTH=3822000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25
+https://ec03-pop1-hlc.tv360.vn/bpk-token/6c2lunppp25dl35uzo2pdnf2gxyljorv/bpk-tv/178/output/178-audio_198800_eng_iv_1=196800-video_iv_1=3417600.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=6348000,AVERAGE-BANDWIDTH=5771000,CODECS="mp4a.40.2,avc1.4D0028",RESOLUTION=1920x1080,FRAME-RATE=25
+https://ec03-pop1-hlc.tv360.vn/bpk-token/6c2lunppp25dl35uzo2pdnf2gxyljorv/bpk-tv/178/output/178-audio_198800_eng_iv_1=196800-video_iv_1=5256400.m3u8
