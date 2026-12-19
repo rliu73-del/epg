@@ -1,0 +1,34 @@
+#EXTM3U
+#EXT-X-VERSION:4
+## Created with Unified Streaming Platform (version=1.15.26-33010)
+
+# AUDIO groups
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-96",LANGUAGE="en",NAME="English",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="https://live.rte.ie/live/a/channel1/channel1.isml/channel1-audio_96k=96000.m3u8?dvr_window_length=30"
+
+# SUBTITLES groups
+#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="textstream",LANGUAGE="en",NAME="English",DEFAULT=YES,AUTOSELECT=YES,URI="https://live.rte.ie/live/a/channel1/channel1.isml/channel1-TTML_English=64000.m3u8?dvr_window_length=30"
+
+# AUDIO groups
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-96",LANGUAGE="ga",NAME="Irish",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="https://live.rte.ie/live/a/channel1/channel1.isml/channel1-alternative_language=96000.m3u8?dvr_window_length=30"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-96",LANGUAGE="ead",NAME="audio_description",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="https://live.rte.ie/live/a/channel1/channel1.isml/channel1-audio_description=96000.m3u8?dvr_window_length=30"
+
+# variants
+#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",SUBTITLES="textstream",CLOSED-CAPTIONS=NONE
+https://live.rte.ie/live/a/channel1/channel1.isml/channel1-video=6000000.m3u8?dvr_window_length=30
+
+# variants
+#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",SUBTITLES="textstream",CLOSED-CAPTIONS=NONE
+https://live.rte.ie/live/a/channel1/channel1.isml/channel1-video=6000000.m3u8?dvr_window_length=30
+
+# variants
+#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",SUBTITLES="textstream",CLOSED-CAPTIONS=NONE
+https://live.rte.ie/live/a/channel1/channel1.isml/channel1-video=6000000.m3u8?dvr_window_length=30
+
+# keyframes
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=22000,CODECS="avc1.64000D",RESOLUTION=416x234,URI="keyframes/channel1-video=144960.m3u8?dvr_window_length=30"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=54000,CODECS="avc1.640015",RESOLUTION=480x270,URI="keyframes/channel1-video=364992.m3u8?dvr_window_length=30"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=107000,CODECS="avc1.64001E",RESOLUTION=640x360,URI="keyframes/channel1-video=729984.m3u8?dvr_window_length=30"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=161000,CODECS="avc1.64001E",RESOLUTION=768x432,URI="keyframes/channel1-video=1099968.m3u8?dvr_window_length=30"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=292000,CODECS="avc1.64001F",RESOLUTION=960x540,URI="keyframes/channel1-video=2000000.m3u8?dvr_window_length=30"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=656000,CODECS="avc1.64001F",RESOLUTION=1280x720,URI="keyframes/channel1-video=4499968.m3u8?dvr_window_length=30"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=875000,CODECS="avc1.640028",RESOLUTION=1920x1080,URI="keyframes/channel1-video=6000000.m3u8?dvr_window_length=30"
