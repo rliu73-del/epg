@@ -1,0 +1,39 @@
+#EXTM3U
+#EXT-X-VERSION:6
+## Created with Unified Streaming Platform  (version=1.13.0-29687)
+## Edited by Unified manifest-edit, using the following pipeline:
+## m3u8_main:
+## - manifest_edit.plugins.m3u8_main.default_language:
+##   - autoselect: 'NO'
+##     default: 'NO'
+##     group-id: audio-ec-3-192
+##     language: nl
+##     type: AUDIO
+##   - autoselect: 'YES'
+##     default: 'NO'
+##     group-id: audio-aacl-128
+##     language: nl
+##     type: AUDIO
+##   - autoselect: 'NO'
+##     default: 'NO'
+##     group-id: audio-aacl-128
+##     language: gos
+##     type: AUDIO
+##   - characteristics: public.accessibility.describes-spoken-dialog,public.accessibility.describes-music-and-sound
+##     default: 'NO'
+##     group-id: textstream
+##     language: .*
+##     type: SUBTITLES
+
+# AUDIO groups
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-128",LANGUAGE="fr",NAME="French",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L4/b21193ce/2ee2c40a.isml/2ee2c40a-audio_fre=128000.m3u8"
+
+# variants
+#EXT-X-STREAM-INF:BANDWIDTH=2591000,AVERAGE-BANDWIDTH=2356000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=29.97,AUDIO="audio-aacl-128",CLOSED-CAPTIONS=NONE
+http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L4/b21193ce/2ee2c40a.isml/2ee2c40a-video=2100000.m3u8
+
+# keyframes
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=44000,CODECS="avc1.64001E",RESOLUTION=768x432,URI="keyframes/2ee2c40a-video=300000.m3u8"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=103000,CODECS="avc1.64001F",RESOLUTION=1024x576,URI="keyframes/2ee2c40a-video=700000.m3u8"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=205000,CODECS="avc1.64001F",RESOLUTION=1280x720,URI="keyframes/2ee2c40a-video=1400000.m3u8"
+#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=307000,CODECS="avc1.640028",RESOLUTION=1920x1080,URI="keyframes/2ee2c40a-video=2100000.m3u8"
