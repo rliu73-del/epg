@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-MEDIA:LANGUAGE="ita",AUTOSELECT=YES,CHANNELS="2",TYPE=AUDIO,URI="https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/child_4.m3u8",GROUP-ID="audio_0",DEFAULT=NO,NAME="Italian"
+#EXT-X-STREAM-INF:CODECS="mp4a.40.2,avc1.64002A",AVERAGE-BANDWIDTH=6740800,RESOLUTION=1920x1080,VIDEO-RANGE=SDR,FRAME-RATE=50.0,BANDWIDTH=7321600,AUDIO="audio_0"
+https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/child_1.m3u8
