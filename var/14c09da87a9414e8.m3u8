@@ -1,0 +1,7 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="program_audio",LANGUAGE="eng",NAME="Default Audio",AUTOSELECT=YES,DEFAULT=YES,CHANNELS="2/2/2"
+#EXT-X-STREAM-INF:BANDWIDTH=3572800,AVERAGE-BANDWIDTH=3440800,CODECS="avc1.4d4028,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=25.000,AUDIO="program_audio"
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master_1280.m3u8
+#EXT-X-MEDIA:TYPE=AUDIO,LANGUAGE="eng",NAME="Alternate Audio",AUTOSELECT=YES,DEFAULT=YES,CHANNELS="2",GROUP-ID="program_audio",URI="https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master_a_32.m3u8"
