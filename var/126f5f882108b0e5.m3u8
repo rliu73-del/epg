@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=4428000,CODECS="avc1.4d0029,mp4a.40.2",RESOLUTION=1920x1080
+https://install.akctvcontrol.com/speed/broadcast/140/file-4428k.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=5928000,CODECS="avc1.4d0029,mp4a.40.2",RESOLUTION=1920x1080
+https://install.akctvcontrol.com/speed/broadcast/140/file-5928k.m3u8
