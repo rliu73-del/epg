@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-ALLOW-CACHE:NO
+
+#EXT-X-STREAM-INF:BANDWIDTH=3596000,FRAME-RATE=50.000,RESOLUTION=1920x1080,CODECS="avc1.4D402A,mp4a.40.2"
+https://n1-bg-ku-r1-1.umn.cdn.united.cloud/stream/playlist/hls/?session=0269aa0b-101b-049e-3d1d-a5a6c4eda34d&stream=hp3500&player=m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=7096000,FRAME-RATE=50.000,RESOLUTION=1920x1080,CODECS="avc1.64002A,mp4a.40.2"
+https://n1-bg-ku-r1-1.umn.cdn.united.cloud/stream/playlist/hls/?session=0269aa0b-101b-049e-3d1d-a5a6c4eda34d&stream=hp7000&player=m3u8
