@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs0",NAME="English",DEFAULT=YES,AUTOSELECT=YES,LANGUAGE="en",CHARACTERISTICS="public.accessibility.describes-spoken-dialog,public.accessibility.describes-music-and-sound",URI="https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/6/subtitles.m3u8"
+#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=3470315,AVERAGE-BANDWIDTH=2962898,CODECS="avc1.4D401F,mp4a.40.2",RESOLUTION=1280x720,SUBTITLES="subs0",FRAME-RATE=29.970
+https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/4/chunklist.m3u8
+#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=4130346,AVERAGE-BANDWIDTH=3512933,CODECS="avc1.4D401F,mp4a.40.2",RESOLUTION=1280x720,SUBTITLES="subs0",FRAME-RATE=29.970
+https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/5/chunklist.m3u8
