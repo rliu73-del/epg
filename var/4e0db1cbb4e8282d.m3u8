@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-playlist",LANGUAGE="ru",NAME="playlist_6",AUTOSELECT=YES,URI="https://stream.smotrim.ru/hls/givc8/playlist_6.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=7699161,AVERAGE-BANDWIDTH=6999238,RESOLUTION=1920x1080,CODECS="avc1.4D4028,mp4a.40.2",FRAME-RATE=25.000,AUDIO="audio-playlist"
+https://stream.smotrim.ru/hls/givc8/playlist_5.m3u8
