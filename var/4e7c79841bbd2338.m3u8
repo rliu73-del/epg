@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio192000aac",NAME="Russian",LANGUAGE="ru",DEFAULT=YES,AUTOSELECT=YES,URI="https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/track_1001_e50aac4b/chunklist.m3u8"
+#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="webvtt37598",NAME="Russian",LANGUAGE="ru",DEFAULT=NO,AUTOSELECT=NO,URI="https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/track_2001_e50aac4b/chunklist.m3u8"
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=18363498,RESOLUTION=1920x1080,AUDIO="audio192000aac",SUBTITLES="webvtt37598",FRAME-RATE=25.000,CODECS="avc1.640028,mp4a.40.2"
+https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/track_105_e50aac4b/chunklist.m3u8
