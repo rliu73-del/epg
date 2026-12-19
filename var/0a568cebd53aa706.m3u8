@@ -1,0 +1,9 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_A1",NAME="audio_4",DEFAULT=YES,CHANNELS="2",URI="https://rtcg-live-open.morescreens.com/RTCG_1_004/media_4.m3u8"
+
+
+
+#EXT-X-STREAM-INF:BANDWIDTH=5135848,RESOLUTION=1920x1080,CODECS="avc1.64002a,mp4a.40.2",AUDIO="group_A1"
+https://rtcg-live-open.morescreens.com/RTCG_1_004/media_3.m3u8
+
