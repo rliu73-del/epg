@@ -1,0 +1,9 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="program_audio_High",NAME="Main",DEFAULT=YES,AUTOSELECT=YES,LANGUAGE="ja",URI="https://media-tyo.hls.nhkworld.jp/hls/wp/live/1/sig/264766841e905cbc08d5a5d81740393544efaa810ce4f629e433632a9438bb28/a1.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="program_audio_High",NAME="sub",DEFAULT=NO,AUTOSELECT=YES,LANGUAGE="en-us",URI="https://media-tyo.hls.nhkworld.jp/hls/wp/live/1/sig/722f31ecdfeabd8b2fbff3365911eeb49c4864d8233e3b1a5e1bd162adfa28f1/a2.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="program_audio_Low",NAME="Main",DEFAULT=NO,AUTOSELECT=YES,LANGUAGE="ja",URI="https://media-tyo.hls.nhkworld.jp/hls/wp/live/1/sig/826bb4d3a4540b6d126a70caad7ac821695252268af68a5bfeeafa7fbdba39df/a3.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="program_audio_Low",NAME="sub",DEFAULT=NO,AUTOSELECT=YES,LANGUAGE="en-us",URI="https://media-tyo.hls.nhkworld.jp/hls/wp/live/1/sig/46c027fa7c70ad299ff12bed25f04395ee25400b6116984622ee6856dc60c589/a4.m3u8"
+#EXT-X-STREAM-INF:PROGRAM-ID=0,BANDWIDTH=1856404,AVERAGE-BANDWIDTH=1790800,CODECS="avc1.4d401f,mp4a.40.2",RESOLUTION=1280x720,AUDIO="program_audio_High",FRAME-RATE=29.970
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/1/sig/a4d3280e04ac0c7f2e1da3efba01188be434d3df06d75347976100b5d49c6137/v1.m3u8
