@@ -1,0 +1,12 @@
+#EXTM3U
+#EXT-X-VERSION:7
+
+# Audio/subtitles
+#EXT-X-MEDIA:NAME="ita",TYPE=AUDIO,LANGUAGE="ita",GROUP-ID="audio_mp4a.40.2_192000",CODECS="mp4a.40.2",DEFAULT=YES,AUTOSELECT=YES,URI="https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/media-audio-stream-1.m3u8"
+
+
+# Video
+#EXT-X-STREAM-INF:CODECS="avc1.640028,mp4a.40.2",BANDWIDTH=4192000,AUDIO="audio_mp4a.40.2_192000",RESOLUTION=1920x1080
+https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/media-video-stream-1.m3u8
+
+
