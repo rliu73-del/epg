@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-ALLOW-CACHE:NO
+
+#EXT-X-STREAM-INF:BANDWIDTH=7096000,FRAME-RATE=50.000,RESOLUTION=1920x1080,CODECS="avc1.64002A,mp4a.40.2"
+https://n1-bg-ku-h3-2.umn.cdn.united.cloud/stream?i=HtEStZNh_rQQFfaeLLM2Aw&a=F6wDNVu4SGH8w0GhLngOni4P3fSj8MxOC1TnL269dr6giR-xY_LGKEF6zytW4q5TEEEl6oS1-aofbnmUrmHKXSHb_OXiZv5y97rTTlEQg8Hxr3OyBE5LPF2e_WXxd4p3VRuqojf02Ru2VJkVAXnU3RLKfEeoZUnx32GkHYwJLR10XsAKZ3PtDTiLaEA1jPosHrexH99_5ssP1UNS3bDzX9MI1z6W7ETsnjeCvgZZjYg&sp=novas&u=novas&session=5e64584a-483b-79ff-b7f5-eedf0fe43e57&player=m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=3596000,FRAME-RATE=50.000,RESOLUTION=1920x1080,CODECS="avc1.4D402A,mp4a.40.2"
+https://n1-bg-ku-h3-2.umn.cdn.united.cloud/stream/playlist/hls/?session=5e64584a-483b-79ff-b7f5-eedf0fe43e57&stream=hp3500&player=m3u8
