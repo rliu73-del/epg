@@ -1,6 +1,10 @@
-name: EPG Daily Refresh
+﻿name: EPG Daily Refresh
 
 on:
+  push:
+    paths:
+      - '.github/workflows/epg-refresh.yml'
+      - '.github/scripts/**'
   schedule:
     # 05:30 Asia/Shanghai (UTC 21:30)
     - cron: '30 21 * * *'
