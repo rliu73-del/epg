@@ -1,0 +1,48 @@
+name: EPG Daily Refresh
+
+on:
+  schedule:
+    # 05:30 Asia/Shanghai (UTC 21:30)
+    - cron: '30 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install lxml
+        run: pip install lxml
+
+      - name: Refresh EPG
+        run: python .github/scripts/epg_refresh_ci.py
+
+      - name: Commit updated EPG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg-tv.xml.gz
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "epg auto refresh $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
+
+      - name: Purge jsDelivr cache
+        run: curl -sS --max-time 60 "https://purge.jsdelivr.net/gh/rliu73-del/epg@main/epg-tv.xml.gz" || true
