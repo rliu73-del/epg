@@ -5,23 +5,21 @@
 # AUDIO groups
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-96",LANGUAGE="en",NAME="English",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="https://live.rte.ie/live/a/channel2/channel2.isml/channel2-audio_96k=96000.m3u8?dvr_window_length=30"
 
-# SUBTITLES groups
-#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="textstream",LANGUAGE="en",NAME="English",DEFAULT=YES,AUTOSELECT=YES,URI="https://live.rte.ie/live/a/channel2/channel2.isml/channel2-TTML_English=64000.m3u8?dvr_window_length=30"
 
 # AUDIO groups
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-96",LANGUAGE="ga",NAME="Irish",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="https://live.rte.ie/live/a/channel2/channel2.isml/channel2-alternative_language=96000.m3u8?dvr_window_length=30"
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-96",LANGUAGE="ead",NAME="audio_description",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="https://live.rte.ie/live/a/channel2/channel2.isml/channel2-audio_description=96000.m3u8?dvr_window_length=30"
 
 # variants
-#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",SUBTITLES="textstream",CLOSED-CAPTIONS=NONE
+#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",CLOSED-CAPTIONS=NONE
 https://live.rte.ie/live/a/channel2/channel2.isml/channel2-video=6000000.m3u8?dvr_window_length=30
 
 # variants
-#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",SUBTITLES="textstream",CLOSED-CAPTIONS=NONE
+#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",CLOSED-CAPTIONS=NONE
 https://live.rte.ie/live/a/channel2/channel2.isml/channel2-video=6000000.m3u8?dvr_window_length=30
 
 # variants
-#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",SUBTITLES="textstream",CLOSED-CAPTIONS=NONE
+#EXT-X-STREAM-INF:BANDWIDTH=7172000,AVERAGE-BANDWIDTH=6520000,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,FRAME-RATE=25,AUDIO="audio-aacl-96",CLOSED-CAPTIONS=NONE
 https://live.rte.ie/live/a/channel2/channel2.isml/channel2-video=6000000.m3u8?dvr_window_length=30
 
 # keyframes
